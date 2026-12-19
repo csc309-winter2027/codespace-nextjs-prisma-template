@@ -1,0 +1,17 @@
+{
+  "name": "Next.js + Prisma 8 + PostgreSQL 18 Codespace",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "forwardPorts": [3000, 5432],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "humao.rest-client",
+        "esbenp.prettier-vscode",
+        "Prisma.prisma"
+      ]
+    }
+  },
+  "postCreateCommand": "cp -n .env.example .env || true && npm install"
+}
