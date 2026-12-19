@@ -11,6 +11,15 @@
         "esbenp.prettier-vscode",
         "Prisma.prisma"
       ]
+    },
+    "codespaces": {
+      "repositories": {
+        "csc309-winter2027/*": {
+          "permissions": {
+            "contents": "write"
+          }
+        }
+      }
     }
   },
   "postCreateCommand": "cp -n .env.example .env || true && npm install"
